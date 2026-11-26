@@ -50,4 +50,6 @@ To understand sales performance, identify profitable product categories, analyze
 
 ## Note
 The dataset used in this project is simulated and intended for learning and portfolio demonstration.
+## Dashboard Preview
 
+![Sales Dashboard](dashboard.png)
